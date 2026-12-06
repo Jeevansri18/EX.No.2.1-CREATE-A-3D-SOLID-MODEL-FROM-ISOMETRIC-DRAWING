@@ -12,65 +12,71 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+1. First we should open the fusion 360,then select new to create a new project.
+2. We should select the view as front or top or which view we want. 
+3. Then click create sketch to start our project.
 
-   Select Sketch > Create Sketch.
 
- ### STEP-2:  Select the Sketch Plane
 
-   Select the Front (XZ) Plane
+<img width="752" height="512" alt="image" src="https://github.com/user-attachments/assets/13a91d58-6587-4aad-81e9-a0c3bad4622e" />
 
-### STEP-3: Create a Rectangle 
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
+4. 4.Select the Extrude tool and enter a height of 50 mm to create the main rectangular block. 
+5. Select the front face of the block and create a new sketch. Draw a circle with a diameter of 
+50 mm at the required position. 
+6. Select the Extrude tool and extend the circular profile outward by 20 mm to create the 
+front cylindrical projection.
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
 
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
+<img width="752" height="485" alt="image" src="https://github.com/user-attachments/assets/fd47332f-2ff5-4cd6-a9bd-2e742c91c0f2" />
 
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+
+
+7. Select the front face of the block and create a new sketch. Draw a circle with a diameter of 
+50 mm at the required position. 
+8. Select the Extrude tool and extend the circular profile outward by 20 mm to create the 
+front cylindrical projection. 
+9. Select the top face of the main block and create a new sketch. Draw a circle with a 
+diameter of 20 mm at the specified position.
+
+
+
+<img width="748" height="437" alt="image" src="https://github.com/user-attachments/assets/de7aa1bc-579b-48d7-b052-37ff76a0212e" />
+
+
+ 
+ 10. Extrude the circular profile upward by 10 mm to create the top cylindrical projection. 
+ 11. Create a sketch on the required plane and use the Line tool to draw the upper raised 
+ portion according to the given inclined shape and 45° angle. 
+ 12. Use the Extrude tool to give the required width to the raised portion and create the upper 
+ sloping block. 
+ 13. Select the top surface near the rear side and create a small rectangular sketch with the 
+ dimensions shown in the reference drawing.
+
+
+<img width="751" height="397" alt="image" src="https://github.com/user-attachments/assets/557e7af6-7cd1-473c-aebc-d3bd83281fc3" />
+
+
+14. So finally we conclude our project by extrude it overall by the given mm.
+
+
+
+<img width="741" height="592" alt="image" src="https://github.com/user-attachments/assets/4bf64008-2883-46bd-97c9-19626645839c" />
+
+
+
+
+
+	
+
+ 
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
+<img width="742" height="511" alt="image" src="https://github.com/user-attachments/assets/d7c026e1-5f99-47c6-9205-f1b760f66ae4" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
